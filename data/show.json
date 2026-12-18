@@ -1,0 +1,174 @@
+{
+  "showTitle": "Årets 2026",
+  "endingTitle": "Det var kvelden",
+  "totalVotes": 15,
+  "students": [
+    "Emil",
+    "Henrik",
+    "Ingrid",
+    "Jonas",
+    "Kari",
+    "Linnea",
+    "Markus",
+    "Nora",
+    "Oscar",
+    "Sara",
+    "Thea"
+  ],
+  "awards": [
+    {
+      "id": "komiker",
+      "title": "Årets komiker",
+      "question": "Hvem fikk rommet til å sprekke?",
+      "scene": "confetti",
+      "accent": "#ff4d6d",
+      "winners": [
+        { "name": "Emil", "votes": 3 },
+        { "name": "Nora", "votes": 3 }
+      ]
+    },
+    {
+      "id": "npc",
+      "title": "Årets NPC",
+      "question": "Hvem gikk gjennom året på autopilot?",
+      "scene": "portal",
+      "accent": "#7cf0ff",
+      "winners": [{ "name": "Jonas", "votes": 5 }]
+    },
+    {
+      "id": "flirt",
+      "title": "Årets flirt",
+      "question": "Hvem smilte litt for lenge?",
+      "scene": "card",
+      "accent": "#ff5ad1",
+      "winners": [{ "name": "Sara", "votes": 10 }]
+    },
+    {
+      "id": "alpha",
+      "title": "Årets Alpha",
+      "question": "Hvem styrte rommet uten å spørre?",
+      "scene": "podium",
+      "accent": "#ffb703",
+      "winners": [{ "name": "Ingrid", "votes": 5 }],
+      "podium": {
+        "second": { "name": "Nora", "votes": 4 },
+        "third": { "name": "Henrik", "votes": 3 }
+      }
+    },
+    {
+      "id": "rampetroll",
+      "title": "Årets rampetroll",
+      "question": "Hvem klarte ikke å la være?",
+      "scene": "trophy",
+      "accent": "#ff6b2c",
+      "winners": [{ "name": "Emil", "votes": 5 }]
+    },
+    {
+      "id": "lojal",
+      "title": "Årets mest loyale",
+      "question": "Hvem stilte opp hver gang?",
+      "scene": "confetti",
+      "accent": "#7dffb3",
+      "winners": [{ "name": "Markus", "votes": 4 }]
+    },
+    {
+      "id": "victim",
+      "title": "Årets victim",
+      "question": "Hvem tok støtten i år?",
+      "scene": "portal",
+      "accent": "#8ab4ff",
+      "winners": [{ "name": "Thea", "votes": 10 }]
+    },
+    {
+      "id": "pet",
+      "title": "Årets teacher's pet",
+      "question": "Hvem satt alltid på første rad?",
+      "scene": "card",
+      "accent": "#e7ff6a",
+      "winners": [{ "name": "Ingrid", "votes": 7 }]
+    },
+    {
+      "id": "unc",
+      "title": "Årets unc",
+      "question": "Hvem er allerede ferdig med alderen?",
+      "scene": "podium",
+      "accent": "#e2c15a",
+      "winners": [{ "name": "Oscar", "votes": 8 }],
+      "podium": {
+        "second": { "name": "Linnea", "votes": 5 },
+        "third": { "name": "Sara", "votes": 2 }
+      }
+    },
+    {
+      "id": "it",
+      "title": "Årets IT",
+      "question": "Hvem er grunnen til at noe i det hele tatt virker?",
+      "scene": "trophy",
+      "accent": "#3dffc5",
+      "winners": [{ "name": "Oscar", "votes": 7 }]
+    },
+    {
+      "id": "yapper",
+      "title": "Årets yapper",
+      "question": "Hvem fylte stillheten før den rakk å oppstå?",
+      "scene": "confetti",
+      "accent": "#ff4fd8",
+      "winners": [{ "name": "Emil", "votes": 6 }]
+    },
+    {
+      "id": "player",
+      "title": "Årets player",
+      "question": "Hvem spilte spillet — og vant?",
+      "scene": "portal",
+      "accent": "#6aa8ff",
+      "winners": [{ "name": "Sara", "votes": 11 }]
+    },
+    {
+      "id": "gymrat",
+      "title": "Årets gymrat",
+      "question": "Hvem var oftere på senteret enn på campus?",
+      "scene": "card",
+      "accent": "#ff7a45",
+      "winners": [{ "name": "Nora", "votes": 11 }]
+    },
+    {
+      "id": "laerer",
+      "title": "Årets lærer",
+      "question": "Hvem overlevde dere i år?",
+      "scene": "trophy",
+      "accent": "#f2d48a",
+      "winners": [{ "name": "Kari", "votes": 9 }]
+    },
+    {
+      "id": "fatass",
+      "title": "Årets fatass",
+      "question": "Hvem tok den tittelen ingen ba om?",
+      "scene": "podium",
+      "accent": "#ff5a3c",
+      "winners": [{ "name": "Sara", "votes": 6 }],
+      "podium": {
+        "second": { "name": "Thea", "votes": 3 },
+        "third": { "name": "Oscar", "votes": 3 }
+      }
+    },
+    {
+      "id": "lateste",
+      "title": "Årets mest lateste",
+      "question": "Hvem utsatte alt til det nesten var for sent?",
+      "scene": "confetti",
+      "accent": "#b388ff",
+      "winners": [{ "name": "Thea", "votes": 13 }]
+    },
+    {
+      "id": "balle",
+      "title": "Årets venstre og høyre balle",
+      "question": "Hvem er uatskillelige?",
+      "scene": "portal",
+      "accent": "#5ce1ff",
+      "winners": [
+        { "name": "Jonas", "votes": 12 },
+        { "name": "Markus", "votes": 12 }
+      ]
+    }
+  ]
+}

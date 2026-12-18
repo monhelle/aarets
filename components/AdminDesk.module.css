@@ -1,0 +1,198 @@
+.desk {
+  min-height: 100%;
+  padding: 4vh 6vw 12vh;
+  background:
+    radial-gradient(ellipse at top, rgba(232, 195, 106, 0.16), transparent 42%),
+    var(--bg);
+}
+
+.top {
+  display: flex;
+  justify-content: space-between;
+  gap: 2rem;
+  align-items: flex-end;
+  max-width: 920px;
+  margin: 0 auto 2rem;
+}
+
+.top h1 {
+  font-family: var(--font-display), sans-serif;
+  font-size: clamp(2.4rem, 5vw, 4.2rem);
+  letter-spacing: -0.05em;
+  line-height: 0.95;
+}
+
+.kicker,
+.note {
+  color: var(--muted);
+}
+
+.kicker {
+  margin-bottom: 0.4rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  font-size: 0.78rem;
+}
+
+.note {
+  max-width: 36rem;
+  margin-top: 0.8rem;
+}
+
+.actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  align-items: stretch;
+}
+
+.primary,
+.quiet,
+.add button,
+.roster button {
+  border: 0;
+  cursor: pointer;
+  font: inherit;
+}
+
+.primary,
+.quiet,
+.add button {
+  border-radius: 999px;
+  padding: 0.7rem 1.1rem;
+}
+
+.primary {
+  background: var(--accent);
+  color: #1a1408;
+  text-align: center;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.quiet,
+.add button {
+  background: transparent;
+  color: var(--ink);
+  border: 1px solid rgba(247, 242, 234, 0.28);
+}
+
+.panel {
+  max-width: 920px;
+  margin: 0 auto 1rem;
+  padding: 1.2rem 1.3rem 1.4rem;
+  border: 1px solid rgba(247, 242, 234, 0.12);
+  border-radius: 22px;
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.panel h2 {
+  font-family: var(--font-display), sans-serif;
+  font-size: 1.45rem;
+  letter-spacing: -0.04em;
+  margin-bottom: 0.9rem;
+}
+
+.awardHead {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: baseline;
+}
+
+.awardHead span {
+  color: var(--accent);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+}
+
+.panel label {
+  display: grid;
+  gap: 0.35rem;
+  margin-top: 0.85rem;
+  color: var(--muted);
+  font-size: 0.82rem;
+}
+
+.panel input,
+.panel textarea,
+.panel select {
+  width: 100%;
+  padding: 0.75rem 0.85rem;
+  border-radius: 12px;
+  border: 1px solid rgba(247, 242, 234, 0.16);
+  background: rgba(0, 0, 0, 0.28);
+  color: var(--ink);
+}
+
+.panel textarea {
+  resize: vertical;
+}
+
+.panel > .quiet {
+  margin-top: 1rem;
+}
+
+.roster {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  list-style: none;
+}
+
+.roster li {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.35rem 0.4rem 0.35rem 0.75rem;
+  border-radius: 999px;
+  background: rgba(232, 195, 106, 0.12);
+}
+
+.roster button {
+  width: 1.6rem;
+  height: 1.6rem;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--ink);
+}
+
+.add {
+  display: flex;
+  gap: 0.6rem;
+  margin-top: 0.9rem;
+}
+
+.add input {
+  flex: 1;
+}
+
+.person {
+  display: grid;
+  grid-template-columns: 1fr 8rem auto;
+  gap: 0.7rem;
+  align-items: end;
+}
+
+.person .quiet {
+  margin-bottom: 0.15rem;
+}
+
+.addCard {
+  display: block;
+  width: min(920px, 100%);
+  margin: 1.2rem auto 0;
+}
+
+@media (max-width: 720px) {
+  .top,
+  .person,
+  .add {
+    display: grid;
+  }
+
+  .person {
+    grid-template-columns: 1fr;
+  }
+}

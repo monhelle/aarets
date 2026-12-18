@@ -1,36 +1,47 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Årets 2026
 
-## Getting Started
+Demo av en kåring. Navnene i utgangspunktet er generiske, så prosjektet kan sendes videre.
 
-First, run the development server:
+## Det som må være installert
+
+Installer [Node.js 20 eller nyere](https://nodejs.org). Den pakken inneholder både `npm` og `npx`. Du trenger ikke laste ned `npx`, Next.js eller Three.js hver for seg.
+
+Ingen database, innlogging eller API-nøkler trengs.
+
+Første gang, inne i prosjektmappen, lastes bibliotekene ned til `node_modules`:
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+`npm install` er nedlastingen. `npm run dev` starter showet. Åpne [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Showet bygges med:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run build
+npm start
+```
 
-## Learn More
+## Styring
 
-To learn more about Next.js, take a look at the following resources:
+- Mellomrom eller Enter går videre. Første trykk på startsiden starter lyden.
+- Pil venstre eller Backspace går tilbake.
+- F slår fullskjerm av og på.
+- M demper lyden.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Før kåringen
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+[http://localhost:3000/admin](http://localhost:3000/admin) brukes til å justere showet:
 
-## Deploy on Vercel
+- tittelen i starten og avslutningstittelen
+- elevnavn
+- tittel, spørsmål, type og vinner på hvert kort
+- nye kort, med typen kort, pokal, podium, portal eller konfetti
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Endringer lagres i nettleseren og brukes i showet. Tilbakestill henter listen fra filen igjen.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Filen som kan sendes
+
+`data/show.json` inneholder tittel, elevnavn og alle årets-kategoriene. Bytt navn og spørsmål der, og send filen eller hele prosjektet.
