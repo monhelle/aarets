@@ -97,7 +97,15 @@
   display: flex;
   justify-content: space-between;
   gap: 1rem;
-  align-items: baseline;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.awardTools {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  flex: none;
 }
 
 .awardHead span {
@@ -105,6 +113,17 @@
   letter-spacing: 0.14em;
   text-transform: uppercase;
   font-size: 0.75rem;
+}
+
+.remove {
+  border: 1px solid rgba(255, 140, 120, 0.55);
+  border-radius: 999px;
+  padding: 0.4rem 0.75rem;
+  background: transparent;
+  color: #ffb4a8;
+  cursor: pointer;
+  font: inherit;
+  font-size: 0.82rem;
 }
 
 .panel label {

@@ -19,10 +19,23 @@ export function AdminDesk() {
   const draft = useShowDraft();
   const [studentName, setStudentName] = useState("");
   const [armedReset, setArmedReset] = useState(false);
+  const [pendingRemove, setPendingRemove] = useState<string | null>(null);
 
   function commit(next: ShowDraft) {
     saveDraft(next);
     setArmedReset(false);
+    setPendingRemove(null);
+  }
+
+  function removeAward(id: string) {
+    if (pendingRemove !== id) {
+      setPendingRemove(id);
+      return;
+    }
+    commit({
+      ...draft,
+      awards: draft.awards.filter((item) => item.id !== id),
+    });
   }
 
   function patchAward(id: string, update: (award: Award) => Award) {
@@ -159,7 +172,12 @@ export function AdminDesk() {
             <h2>
               {String(index + 1).padStart(2, "0")} {award.title.trim() || "Uten tittel"}
             </h2>
-            <span>{SCENE_LABEL[award.scene]}</span>
+            <div className={styles.awardTools}>
+              <span>{SCENE_LABEL[award.scene]}</span>
+              <button type="button" className={styles.remove} onClick={() => removeAward(award.id)}>
+                {pendingRemove === award.id ? "Bekreft sletting" : "Fjern kort"}
+              </button>
+            </div>
           </div>
           <label>
             Tittel
@@ -252,20 +270,6 @@ export function AdminDesk() {
               Legg til delt vinner
             </button>
           )}
-          {draft.awards.length > 1 ? (
-            <button
-              type="button"
-              className={styles.quiet}
-              onClick={() =>
-                commit({
-                  ...draft,
-                  awards: draft.awards.filter((item) => item.id !== award.id),
-                })
-              }
-            >
-              Fjern kort
-            </button>
-          ) : null}
         </section>
       ))}
       <button
