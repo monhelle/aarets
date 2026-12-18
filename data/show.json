@@ -141,8 +141,8 @@
     },
     {
       "id": "fatass",
-      "title": "Årets fatass",
-      "question": "Hvem tok den tittelen ingen ba om?",
+      "title": "Årets smartass",
+      "question": "Hvem tok den tittelen som smarteste i klassen?",
       "scene": "podium",
       "accent": "#ff5a3c",
       "winners": [{ "name": "Sara", "votes": 6 }],
@@ -161,7 +161,7 @@
     },
     {
       "id": "balle",
-      "title": "Årets venstre og høyre balle",
+      "title": "Årets siamesiske tvillinger",
       "question": "Hvem er uatskillelige?",
       "scene": "portal",
       "accent": "#5ce1ff",
